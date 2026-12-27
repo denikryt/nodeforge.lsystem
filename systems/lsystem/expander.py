@@ -1,6 +1,6 @@
 """Deterministic L-system token rewriting."""
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from .interface import _Module as LSystemModule
 
 MAX_LSYSTEM_SYMBOLS = 200000

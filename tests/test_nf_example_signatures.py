@@ -1,4 +1,4 @@
-"""Source-level regression checks for typed L-System examples on NodeForge 0.90.2."""
+"""Source-level regression checks for typed L-System examples on NodeForge 0.113.2."""
 
 from __future__ import annotations
 

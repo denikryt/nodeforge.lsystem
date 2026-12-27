@@ -1,6 +1,6 @@
 """Backend selection and materialization for L-systems."""
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue, NFType
 from .runtime_tables import (
     DRAW_MASK_ATTR,

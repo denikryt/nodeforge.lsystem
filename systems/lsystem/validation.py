@@ -2,7 +2,7 @@
 
 import re
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from .modules import BUILTIN_COMMANDS as COMMANDS, parse_rule_predecessor
 from .interface import _Module as LSystemModule
 

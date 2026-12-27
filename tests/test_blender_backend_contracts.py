@@ -11,7 +11,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.nf_types import NFType
 from systems.lsystem import backends
 

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "nodeforge.lsystem",
   "name": "NodeForge L-System",
-  "version": "4.1",
+  "version": "4.2",
   "author": "nachitima",
   "description": "L-system constructors.",
-  "nodeforge_min_version": "0.90.2",
+  "nodeforge_min_version": "0.113.2",
   "contents": {
     "examples": "examples",
     "systems": "systems"

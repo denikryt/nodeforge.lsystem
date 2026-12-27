@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from math import cos, radians, sin
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue
 from .interface import _Module as LSystemModule
 

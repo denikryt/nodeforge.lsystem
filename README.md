@@ -4,7 +4,7 @@ NodeForge L-System is an installable package for NodeForge that builds static an
 
 ## Compatibility
 
-NodeForge L-System requires NodeForge 0.90.2 or newer. Download `nodeforge.lsystem-v<version>_nf-v<minimum-nodeforge-version>.zip` from [NodeForge L-System releases](https://github.com/denikryt/nodeforge.lsystem/releases), then install it with **NodeForge → Packages → Install ZIP**.
+NodeForge L-System requires NodeForge 0.113.2 or newer. Download `nodeforge.lsystem-v<version>_nf-v<minimum-nodeforge-version>.zip` from [NodeForge L-System releases](https://github.com/denikryt/nodeforge.lsystem/releases), then install it with **NodeForge → Packages → Install ZIP**.
 
 ## Public callables
 

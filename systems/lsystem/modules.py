@@ -6,7 +6,7 @@ import hashlib
 import re
 from collections.abc import Mapping
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from .interface import LSystemMarker, _Module as LSystemModule, _ModuleArg as ModuleArg
 
 BUILTIN_COMMANDS = frozenset(("F", "f", "+", "-", "^", "&", "/", "\\", "[", "]"))

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue, NFType
 
 from . import resources

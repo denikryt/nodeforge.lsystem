@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue
 
 from .analysis import analyze

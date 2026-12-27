@@ -8,9 +8,9 @@ from pathlib import Path
 
 import pytest
 
-from NodeForge import packages
-from NodeForge.errors import CompileError
-from NodeForge.evaluation_modes import EvaluationMode
+from NodeForge.environment import packages
+from NodeForge.core.errors import CompileError
+from NodeForge.core.evaluation_modes import EvaluationMode
 from NodeForge.extensions.registry import ExtensionOwnerSession, capture_owner_code_snapshot
 from NodeForge.nf_types import NFType
 
@@ -139,13 +139,13 @@ def test_package_semantic_source_has_no_compiler_or_backend_carrier_dependency()
         assert token not in source
 
 
-def test_lsystem_manifest_targets_nodeforge_0902():
-    """The typed L-System 4.1 examples require NodeForge 0.90.2 or later."""
+def test_lsystem_manifest_targets_nodeforge_01132():
+    """The L-System 4.2 package requires NodeForge 0.113.2 or later."""
     manifest = packages.validate_package_root(ROOT)
     raw = json.loads((ROOT / "nodeforge_package.json").read_text(encoding="utf-8"))
-    assert manifest.version == "4.1"
+    assert manifest.version == "4.2"
     assert manifest.import_name == "lsystem"
-    assert raw["nodeforge_min_version"] == "0.90.2"
+    assert raw["nodeforge_min_version"] == "0.113.2"
     assert raw.get("nodeforge_max_version") is None
 
 

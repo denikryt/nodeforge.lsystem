@@ -11,18 +11,18 @@ import pytest
 
 import NodeForge
 from NodeForge.blender.extension_backend import _validate_result
-from NodeForge.compiler_identities import GroupCompilationIdentity
-from NodeForge.errors import CompileError
+from NodeForge.core.compiler_identities import GroupCompilationIdentity
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue
-from NodeForge.extensions.contracts import TypeSpec
+from NodeForge.core.extension_contracts import TypeSpec
 from NodeForge.extensions.registry import ExtensionOwnerSession, ExtensionRegistry, capture_owner_code_snapshot
 from NodeForge.extension_semantic_api import RuntimeRef
-from NodeForge.extensions.values import ExtensionDependencySlot, ExtensionValue, pack_value, unpack_value
+from NodeForge.core.extension_values import ExtensionDependencySlot, ExtensionValue, pack_value, unpack_value
 from NodeForge.nf_types import NFType
-from NodeForge.resolved_environment import (
+from NodeForge.environment.resolved_environment import ResolvedEnvironment
+from NodeForge.semantic.source_environment import (
     PackageCallableExport,
     ResolvedCatalog,
-    ResolvedEnvironment,
     ResolvedPackageNamespace,
 )
 from NodeForge.semantic.group import analyze_group_source
@@ -493,7 +493,7 @@ def test_examples_resolve_system_through_package_alias(example, tmp_path):
     """Every shipped example resolves its qualified system call through Extension API v2."""
     _session_obj, _registry, by_name, environment = _registry_environment()
     # Supply the optional example dependency without requiring a sibling Math checkout.
-    from NodeForge.catalog import LibraryEntryRecord
+    from NodeForge.core.source_catalog import LibraryEntryRecord
     source = tmp_path / "radians.nf"
     source.write_text('x = input_float("X")\noutput(x * pi / 180)\n', encoding="utf-8")
     record = LibraryEntryRecord("functions", "radians", "source", source,

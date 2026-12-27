@@ -1,6 +1,6 @@
 """Structural analysis for expanded L-system command streams."""
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 from NodeForge.extension_api import ExtensionBackendValue
 from .interface import _Module as LSystemModule
 from .model import LSystemAnalysis

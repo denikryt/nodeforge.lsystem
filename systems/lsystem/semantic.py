@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 
 from .interface import (
     LSystemAngle,

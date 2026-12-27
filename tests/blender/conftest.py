@@ -14,14 +14,14 @@ for path in (PROJECT_ROOT, ADDON_ROOT, BLENDER_TESTS):
     if str(path) not in sys.path:
         sys.path.insert(0, str(path))
 
-from NodeForge import packages
+from NodeForge.environment import packages
 
 
 @pytest.fixture(scope="session", autouse=True)
 def installed_lsystem_package():
     with tempfile.TemporaryDirectory() as tmp:
         packages.set_packages_dir_for_tests(Path(tmp) / "packages")
-        packages.install_package_directory(PACKAGE_ROOT, allow_python=True)
+        packages.install_package_directory(PACKAGE_ROOT)
         try:
             yield
         finally:

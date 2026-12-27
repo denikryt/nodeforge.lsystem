@@ -5,13 +5,13 @@ from __future__ import annotations
 import bpy
 import pytest
 
-from NodeForge import compiler
+from NodeForge.workflow import compiler
 from NodeForge.blender import generated_resources
 from NodeForge.blender.storage import _extract_group_source
 from NodeForge.extension_api import ExtensionBackendContext, ExtensionBackendValue
 from NodeForge.extensions.registry import ExtensionRegistry
 from NodeForge.nf_types import NFType
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 import helpers
 
 

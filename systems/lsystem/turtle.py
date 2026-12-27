@@ -2,7 +2,7 @@
 
 import math
 
-from NodeForge.errors import CompileError
+from NodeForge.core.errors import CompileError
 
 from .interface import _Module as LSystemModule
 from .model import (
